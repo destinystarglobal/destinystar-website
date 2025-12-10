@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow API routes from being indexed
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://destinystar.com/sitemap.xml
+
+
+
